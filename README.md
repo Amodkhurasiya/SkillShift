@@ -10,7 +10,6 @@
 
 **Live Demo:** [Your deployment URL]  
 **Developer:** Amod Khurasiya  
-**Project Duration:** [Your timeline]
 
 ---
 
